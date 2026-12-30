@@ -12,7 +12,9 @@
 | `202609323_LLM.ipynb` | Task 1 solved by prompting Qwen3-1.7B (zero-shot and few-shot) |
 | `202609323_Task2.ipynb` | Task 2 (Option A): tagging complaint phrases in negative reviews with DistilBERT; Part F pipeline |
 
-Run each notebook in Google Colab with a T4 GPU (Runtime → Run all). They download the dataset from Hugging Face and read the files below from this repository.
+The notebooks are saved with all their outputs from the final runs. Run order: Task 1 → LLM → Task 2 (Task 2 needs the Task 1 predictions; the Task 1 comparison table needs the LLM results).
+
+To run one again, open it in Google Colab with a T4 GPU and choose Runtime → Run all. Each notebook downloads the dataset from Hugging Face and reads the files below from this repository. GPU training is not fully deterministic, so DistilBERT numbers can change slightly between runs.
 
 ## The `data` folder
 
