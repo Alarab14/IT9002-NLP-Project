@@ -1,0 +1,2 @@
+Model,Prompt,Prompt version,Validation macro-F1 (zero-shot),Validation macro-F1 (few-shot),Test accuracy,Test macro-F1,Test negative recall,Failed answers (test),Seconds per review,"Seconds per 1,000 reviews",Hardware,"Cost per 1,000 reviews (USD)",Note
+Qwen3-1.7B,few-shot,v2,0.8429,0.945,0.944,0.9439991039856638,0.948,0,0.08735904887999993,87.35904887999993,Tesla T4,0.0,Runs locally on a free Colab GPU: no API fees
